@@ -8,6 +8,8 @@
 <a href="https://researchvex.org"><img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/btn-site.svg" width="32%" alt="Website: researchvex.org"></a>
 <a href="mailto:hello@researchvex.org"><img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/btn-email.svg" width="32%" alt="Email hello@researchvex.org"></a>
 
+<p><b>Find us:</b> <a href="https://bsky.app/profile/researchvex.org">Bluesky</a> · <a href="https://mastodon.social/@researchvex">Mastodon</a> · <a href="https://zenodo.org/communities/researchvex">Zenodo</a></p>
+
 </div>
 
 ## One home for research, wherever you are
