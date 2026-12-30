@@ -1,0 +1,54 @@
+name: "Reproduction report"
+description: "Share what happened when you reran a paper, success or not"
+title: "[Report] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not include personal data, passwords or tokens."
+  - type: input
+    id: paper
+    attributes:
+      label: "Paper link"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: "Your repository or notes"
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: "Outcome"
+      options:
+        - Reproduced
+        - Partly reproduced
+        - Not reproduced
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: "Environment"
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: "Results compared with the paper"
+    validations:
+      required: true
+  - type: textarea
+    id: authors
+    attributes:
+      label: "Contact with the authors"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Before you send"
+      options:
+        - label: "I recorded the steps so others can check them"
+          required: true
+        - label: "If results differ, I contacted the authors and gave them time to reply"
+          required: true

@@ -1,0 +1,39 @@
+name: "Propose a paper"
+description: "Suggest a paper with public code to reproduce"
+title: "[Paper] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not include personal data, passwords or tokens."
+  - type: input
+    id: paper
+    attributes:
+      label: "Paper link (DOI or arXiv)"
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: "Public code repository"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Result to reproduce"
+      description: "Which table or figure?"
+    validations:
+      required: true
+  - type: input
+    id: compute
+    attributes:
+      label: "Estimated compute needed"
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Before you send"
+      options:
+        - label: "The code is public and has a licence that allows running it"
+          required: true
+        - label: "I read the Code of Conduct"
+          required: true

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Join the waitlist"
+    url: https://researchvex.org/#contact
+    about: "Be told when the first group opens"
+  - name: "Private questions and security reports"
+    url: https://researchvex.org
+    about: "Email hello@researchvex.org"

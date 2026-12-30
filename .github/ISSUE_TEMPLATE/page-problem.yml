@@ -1,0 +1,26 @@
+name: "Problem with a page"
+description: "A broken link, mistake or display problem"
+title: "[Page] "
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not include personal data, passwords or tokens."
+  - type: input
+    id: where
+    attributes:
+      label: "Page or link"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is wrong?"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "Before you send"
+      options:
+        - label: "I checked that it is not already reported"
+          required: true

@@ -1,43 +1,53 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/banner.png" width="100%" alt="ResearchVex">
+<img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/hero.svg" width="100%" alt="ResearchVex: Rerun the research. Report what really happened.">
 
-<br><br>
+<br>
 
-[![Website](https://img.shields.io/badge/Visit-Website-0E2341?style=for-the-badge)](https://researchvex.org)
-[![Waitlist](https://img.shields.io/badge/Join-Waitlist-10807A?style=for-the-badge)](https://researchvex.org)
-[![Support](https://img.shields.io/badge/Become-Supporter-C69332?style=for-the-badge)](https://researchvex.org/supporters/)
-
-**An open-source, non-commercial research initiative**
+<a href="https://researchvex.org/#contact"><img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/btn-waitlist.svg" width="32%" alt="Join the waitlist"></a>
+<a href="https://researchvex.org"><img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/btn-site.svg" width="32%" alt="Website: researchvex.org"></a>
+<a href="mailto:hello@researchvex.org"><img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/btn-email.svg" width="32%" alt="Email hello@researchvex.org"></a>
 
 </div>
 
-## 🔬 Reproduction Lab
+## One home for research, wherever you are
 
-> Published results should be checkable. Students rerun the code behind published papers, with a mentor, and report honestly what happened.
+**ResearchVex** is an open research platform, being built, where students, independent researchers, professors and labs can meet, share resources and publish their work.
 
-```mermaid
-flowchart TD
-    A[📄 Pick a paper] --> B[💻 Rerun the code]
-    B --> C[🔍 Independent verification]
-    C --> D[📢 Publish what happened]
-```
+We are starting with one section, the **Reproduction Lab**: students rerun the code behind published papers, with a mentor, and report honestly what happened. We start with **AI and computer science**.
 
-**Current focus:** `Artificial Intelligence` `Computer Science` `Reproducibility`
+> A failed reproduction is a result too. It is not proof of misconduct.
 
-## 🤝 Join us
+<img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/pipeline.svg" width="100%" alt="Five steps: 1 pick a paper with public code, 2 plan with a mentor, 3 run and record every step, 4 compare with the paper, 5 publish the report and code">
 
-| 🎓 Students | 🧑‍🏫 Researchers | 💛 Supporters |
-|:---:|:---:|:---:|
-| Learn by rerunning real research | Mentor a reproduction | Servers, tech or grants |
-| [Join the waitlist](https://researchvex.org) | [Become a mentor](https://researchvex.org) | [Support us](https://researchvex.org/supporters/) |
+## Take part
 
----
+| I am a... | Start here |
+|---|---|
+| Student | [Join the waitlist](https://researchvex.org/#contact) |
+| Researcher or mentor | [Write to us](mailto:hello@researchvex.org) |
+| Supporter (servers, services, grants, skills) | [Offer support](https://researchvex.org/supporters/) |
+| Someone with a paper to suggest | [Propose a paper](https://github.com/ResearchVex/.github/issues/new?template=paper-proposal.yml) |
+
+## Support for projects
+
+<img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/criteria.svg" width="100%" alt="A project needs: an open repository and licence, a short plan, a GitHub or ORCID profile, independent verification by the ResearchVex team, and a promise to publish results">
+
+Meeting these criteria does not guarantee resources. Full terms: [Rewards and Support Terms](https://researchvex.org/rewards-and-support-terms/).
+
+## Where we are going
+
+<img src="https://raw.githubusercontent.com/ResearchVex/.github/main/profile/assets/roadmap.svg" width="100%" alt="Reproduction Lab first. Community, resource exchange, open publishing and supporters are planned and not open yet.">
+
+ResearchVex is at an early stage. We are building the first group, and we will only show results and partners that are real.
+
+## Read more
+
+- [How the Reproduction Lab works](https://github.com/ResearchVex/.github/blob/main/docs/how-it-works.md)
+- [Reproduction plan template](https://github.com/ResearchVex/.github/blob/main/templates/reproduction-plan.md) and [report template](https://github.com/ResearchVex/.github/blob/main/templates/reproduction-report.md)
+- [Frequently asked questions](https://github.com/ResearchVex/.github/blob/main/docs/faq.md)
+- [Contributing](https://github.com/ResearchVex/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/ResearchVex/.github/blob/main/CODE_OF_CONDUCT.md) · [Support](https://github.com/ResearchVex/.github/blob/main/SUPPORT.md) · [Security](https://github.com/ResearchVex/.github/blob/main/SECURITY.md)
 
 <div align="center">
-
-<img src="https://github.com/ResearchVex.png?size=80" width="40" alt="logo">
-
-**[researchvex.org](https://researchvex.org)** · [hello@researchvex.org](mailto:hello@researchvex.org)
-
+<sub><b>Open research · Reproducibility · AI · Computer science · Open source · Mentorship</b></sub>
 </div>
